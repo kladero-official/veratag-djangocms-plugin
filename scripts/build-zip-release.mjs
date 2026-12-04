@@ -1,0 +1,11 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {runtimeEntries,syncAdminAssets,zipEntries} from './package-extension.mjs';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const read=name=>JSON.parse(readFileSync(resolve(root,name),'utf8'));
+const pkg=read('package.json'),lock=read('package-lock.json');
+if(pkg.name!=='veratag-djangocms-plugin'||!/^\d+\.\d+\.\d+$/.test(pkg.version)||pkg.name!==lock.name||pkg.version!==lock.version||pkg.name!==lock.packages[''].name||pkg.version!==lock.packages[''].version)throw new Error('Invalid release metadata or lock mismatch');
+writeFileSync(resolve(root,'veratag_django_cms/_version.py'),`__version__ = "${pkg.version}"\n`);
+syncAdminAssets(root);
+console.log(zipEntries(runtimeEntries(root),resolve(root,'dist',`${pkg.name}-${pkg.version}.zip`)));

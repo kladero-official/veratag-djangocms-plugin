@@ -1,0 +1,9 @@
+.veratag-toolbar-mark::before {
+  content: '';
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-inline-end: 6px;
+  vertical-align: middle;
+  background: url('./vera-tag-mark-white.svg') center / contain no-repeat;
+}
