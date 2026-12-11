@@ -24,12 +24,14 @@ Install the package into the virtual environment of your django CMS site:
 python -m pip install veratag-django-cms-extension
 ```
 
-Setup also requires changes to your Django settings and URL configuration, database migrations and a scheduled command. Follow the [setup guide](https://github.com/kladero/veratag-djangocms-plugin#getting-started).
+Setup also requires changes to your Django settings and URL configuration, database migrations and a scheduled command. Follow the [setup guide](https://github.com/kladero-official/veratag-djangocms-plugin#getting-started).
 
 ## Links
 
-- [Source code](https://github.com/kladero/veratag-djangocms-plugin)
-- [Release notes](https://github.com/kladero/veratag-djangocms-plugin/blob/main/docs/CHANGELOG.md)
-- [Issues](https://github.com/kladero/veratag-djangocms-plugin/issues)
+- [Source code](https://github.com/kladero-official/veratag-djangocms-plugin)
+- [Release notes](https://github.com/kladero-official/veratag-djangocms-plugin/blob/main/docs/CHANGELOG.md)
+- [Issues](https://github.com/kladero-official/veratag-djangocms-plugin/issues)
 
-Published under the GNU General Public License, version 2 or later. The extension requires the separately operated vera[tag] service.
+## License
+
+Copyright © 2026 Kladero GmbH. Published under the GNU General Public License, version 2 or later. The extension requires the separately operated vera[tag] service.

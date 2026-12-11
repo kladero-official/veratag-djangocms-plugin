@@ -5,29 +5,41 @@ build-backend = "hatchling.build"
 [project]
 name = "veratag-django-cms-extension"
 dynamic = ["version"]
-description = "vera[tag] for django CMS: verifiable content disclosures with pull and push synchronization"
+description = "Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on django CMS sites."
 readme = "PYPI.md"
 requires-python = ">=3.12,<3.13"
 license = "GPL-2.0-or-later"
 license-files = ["LICENSE", "TRADEMARKS.md", "THIRD_PARTY_NOTICES.txt"]
 authors = [{ name = "Kladero GmbH" }]
-keywords = ["django-cms", "veratag", "disclosure", "transparency", "kladero"]
+maintainers = [{ name = "Kladero GmbH" }]
+keywords = ["veratag", "kladero", "ai", "disclosure", "transparency", "content-labeling", "django", "django-cms"]
 classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Web Environment",
   "Framework :: Django",
   "Framework :: Django :: 5.2",
+  "Framework :: Django CMS",
+  "Framework :: Django CMS :: 5.1",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
   "Programming Language :: Python :: 3.12",
-  "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: Content Management System"
+  "Topic :: Internet :: WWW/HTTP :: Dynamic Content :: Content Management System",
 ]
 dependencies = [
   "Django>=5.2,<5.3",
   "django-cms==5.1.3",
-  "cryptography>=43,<47"
+  "cryptography>=50,<52"
 ]
 
 [project.urls]
 Homepage = "https://vera-tag.com"
-Source = "https://github.com/kladero/veratag-djangocms-plugin"
-Issues = "https://github.com/kladero/veratag-djangocms-plugin/issues"
+Company = "https://kladero.com"
+Documentation = "https://github.com/kladero-official/veratag-djangocms-plugin#getting-started"
+Source = "https://github.com/kladero-official/veratag-djangocms-plugin"
+Issues = "https://github.com/kladero-official/veratag-djangocms-plugin/issues"
+Changelog = "https://github.com/kladero-official/veratag-djangocms-plugin/blob/main/docs/CHANGELOG.md"
 
 [tool.hatch.version]
 path = "veratag_django_cms/_version.py"
